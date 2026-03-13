@@ -46,6 +46,8 @@ Visualization – Build dashboards using Tableau
 Web Integration – Embed dashboard in a Flask web application
 
 ## Project Structure
+
+```
 project/
 │
 ├── data/
@@ -68,6 +70,7 @@ project/
 │
 ├── requirements.txt
 └── README.md
+```
 ## Installation & Setup
 1️⃣ Prerequisites
 
